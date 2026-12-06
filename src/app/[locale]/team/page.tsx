@@ -10,10 +10,11 @@ type Props = { params: Promise<{ locale: string }> };
 
 const members = [
   { name: "Nirmal Kumar", role: "chairman", image: "/team/nirmal-kumar.jpg", width: 768, height: 774, position: "center 35%" },
+  { name: "Charuseetha Meloth", role: "programAdvisor", image: "/team/charuseetha-meloth.jpg", width: 768, height: 1024, position: "center 30%" },
   { name: "Ahmmed Shareen", role: "managingTrustee", image: "/team/ahmmed-shareen.jpg", width: 922, height: 768, position: "center 42%" },
   { name: "Irfad Mayippady", role: "communityOutreach", image: "/team/irfad-mayippady.jpg", width: 768, height: 768, position: "center 35%" },
   { name: "Vipin Lal", role: "fieldCoordinator", image: "/team/vipin-lal-portrait.jpg", width: 768, height: 1327, position: "center 35%" },
-  { name: "Charuseetha Meloth", role: "programAdvisor", image: "/team/charuseetha-meloth.jpg", width: 768, height: 1024, position: "center 30%" },
+  { name: "Fazal Rahiman", role: "technicalHead", image: "/team/Muhammed-Fazal-Rahiman.png", width: 840, height: 607, position: "center 35%" },
   { name: "Abdul Rahman Murshid", role: "logisticsRelief", image: "/team/abdul-rahman-murshid-portrait.jpg", width: 544, height: 1350, position: "center 30%" },
   { name: "Anaswara K V", role: "intern", image: "/team/anaswara-k-v.jpg", width: 768, height: 768, position: "center 35%" },
 ] as const;
